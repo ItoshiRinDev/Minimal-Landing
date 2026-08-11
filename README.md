@@ -19,3 +19,4 @@
 * **CSS3** — Flexbox, переменные, обнуление стилей (`reset.css`)
 * **JavaScript** — Инициализация скриптов
 * **AOS (Animate On Scroll)** — Анимации элементов при прокрутке
+* [Demo](https://itoshirindev.github.io/Minimal-Landing/)
